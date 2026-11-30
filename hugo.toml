@@ -3,3 +3,5 @@ theme = 'paper'
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+baseURL = "https://elinochadam.se/"
