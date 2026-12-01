@@ -11,7 +11,7 @@ env:
 on:
   push:
     branches:
-      - main
+      - deploy
   workflow_dispatch:
 permissions:
   contents: read
