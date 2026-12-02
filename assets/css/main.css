@@ -30,8 +30,16 @@ html { scroll-behavior: smooth; }
   align-items: center;
   background: linear-gradient(180deg, var(--bg) 0%, #f1e8db 100%);
 }
-.hero-inner {
-  width: 100%;
+.hero-inner, section {
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 .hero h1 {
   margin: 0.5rem 0 0;
@@ -63,18 +71,6 @@ nav {
 }
 a { color: var(--accent); }
 
-/* Shared narrow, left-aligned column */
-.hero-inner, section, footer {
-  max-width: var(--max-width);
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
-}
-section, footer {
-  padding-top: 2rem;
-  padding-bottom: 2rem;
-}
 h2 {
   font-weight: 400;
   color: var(--accent);
@@ -96,4 +92,8 @@ ul {
   color: var(--bg);
 }
 
-footer { font-size: 0.9rem; }
+footer {
+  background: #f1e8db;
+  padding: 3rem max(1rem, calc((100% - var(--max-width)) / 2 + 1rem));
+  font-size: 0.9rem;
+}
