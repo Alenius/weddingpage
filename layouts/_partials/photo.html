@@ -1,0 +1,28 @@
+{{/*
+  Responsive photo from assets/. Usage:
+  {{ partial "photo.html" (dict "src" "uyuni.jpeg" "alt" "...") }}
+  Hugo resizes it into several widths; the browser picks the smallest
+  that fits the screen. WebP for modern browsers, JPEG for the rest.
+  Processed images carry no EXIF data (no GPS location leaks).
+*/}}
+{{ $img := resources.Get .src }}
+{{ $widths := slice 480 800 1200 1600 }}
+{{ $sizes := "(min-width: 48rem) 48rem, 100vw" }}
+{{ $webp := slice }}
+{{ $jpeg := slice }}
+{{ range $widths }}
+  {{ $w := printf "%dx webp q80" . | $img.Resize }}
+  {{ $j := printf "%dx jpg q80" . | $img.Resize }}
+  {{ $webp = $webp | append (printf "%s %dw" $w.RelPermalink .) }}
+  {{ $jpeg = $jpeg | append (printf "%s %dw" $j.RelPermalink .) }}
+{{ end }}
+{{ $fallback := $img.Resize "1200x jpg q80" }}
+<figure class="photo">
+  <picture>
+    <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $sizes }}">
+    <img src="{{ $fallback.RelPermalink }}"
+         srcset="{{ delimit $jpeg ", " }}" sizes="{{ $sizes }}"
+         width="{{ $fallback.Width }}" height="{{ $fallback.Height }}"
+         alt="{{ .alt }}" loading="lazy" decoding="async">
+  </picture>
+</figure>
