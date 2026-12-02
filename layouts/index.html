@@ -1,0 +1,40 @@
+{{ define "main" }}
+<header class="hero">
+  <h1>{{ site.Title }}</h1>
+  <p class="date">18 september 2027 · Litslena bygdegård</p>
+</header>
+
+<nav>
+  <a href="#schedule">Schedule</a>
+  <a href="#venue">Venue</a>
+  <a href="#rsvp">RSVP</a>
+</nav>
+
+<main>
+  <section id="schedule">
+    <h2>Schedule</h2>
+    <ul>
+      <li><strong>14:00</strong> Ceremony</li>
+      <li><strong>16:00</strong> Dinner</li>
+      <li><strong>20:00</strong> Party</li>
+    </ul>
+  </section>
+
+  <section id="venue">
+    <h2>Venue</h2>
+    <p>Venue name, address.</p>
+    <p>Directions, parking, accommodation.</p>
+  </section>
+
+  <section id="rsvp">
+    <h2>RSVP</h2>
+    <p>Please reply by DATE.</p>
+    {{/* Replace the href with your form link (Google Forms, Tally, Formspree) */}}
+    <a class="button" href="#">Open RSVP form</a>
+  </section>
+</main>
+
+<footer>
+  <p>Questions? Contact us at <a href="mailto:you@example.com">you@example.com</a></p>
+</footer>
+{{ end }}
