@@ -1,14 +1,15 @@
 {{ define "main" }}
 <header class="hero">
-  <h1>{{ site.Title }}</h1>
-  <p class="date">18 september 2027 · Litslena bygdegård</p>
+  <div class="hero-inner">
+    <p class="date">18 september 2027 · Litslena bygdegård</p>
+    <h1>{{ site.Title }}</h1>
+    <nav>
+      <a href="#schedule">Schema</a>
+      <a href="#venue">Plats</a>
+      <a href="#rsvp">OSA</a>
+    </nav>
+  </div>
 </header>
-
-<nav>
-  <a href="#schedule">Schema</a>
-  <a href="#venue">Plats</a>
-  <a href="#rsvp">OSA</a>
-</nav>
 
 <main>
   <section id="schedule">
@@ -22,19 +23,15 @@
 
   <section id="venue">
     <h2>Plats</h2>
-    <p>Venue name, address.</p>
+    <p>Plats name, address.</p>
     <p>Directions, parking, accommodation.</p>
   </section>
 
   <section id="rsvp">
     <h2>OSA</h2>
-    <p>Please reply by DATE.</p>
+    <p>Svara innan 1:a maj 2026.</p>
     {{/* Replace the href with your form link (Google Forms, Tally, Formspree) */}}
-    <a class="button" href="#">Open RSVP form</a>
+    <a class="button" href="#">Open OSA form</a>
   </section>
 </main>
-
-<footer>
-  <p>Questions? Contact us at <a href="mailto:you@example.com">you@example.com</a></p>
-</footer>
 {{ end }}
