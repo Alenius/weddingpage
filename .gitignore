@@ -1,0 +1,5 @@
+# Build output (rebuilt by the GitHub workflow)
+/public/
+
+# Hugo image-processing cache
+/resources/
