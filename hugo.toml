@@ -1,3 +1,6 @@
 baseURL = "https://elinochadam.se/"
 languageCode = "sv"
 title = "Elin och Adam"
+
+# Single-page site: skip the auto-generated tag/category pages
+disableKinds = ["taxonomy", "term"]
