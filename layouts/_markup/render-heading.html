@@ -1,0 +1,4 @@
+{{- /* Markdown headings sit one level below the page title:
+       "# X" renders as <h2>, "## X" as <h3>. */ -}}
+{{- $level := add .Level 1 | math.Min 6 -}}
+<h{{ $level }} id="{{ .Anchor }}">{{ .Text }}</h{{ $level }}>

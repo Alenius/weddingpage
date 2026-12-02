@@ -79,6 +79,20 @@ ul {
   list-style: none;
   padding: 0;
 }
+.page-text ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.page-text h2 {
+  margin-top: 3rem;
+}
+h3 {
+  font-weight: 400;
+  margin-bottom: 0.25rem;
+}
+h3 + p {
+  margin-top: 0;
+}
 
 /* Button */
 .button {
@@ -109,13 +123,22 @@ footer {
   font-size: 1.15rem;
 }
 
-/* Photo right below the hero: full width on phones, capped on desktop */
-.photo {
-  max-width: 48rem;
-  margin: 0 auto;
+/* Photo inside the hero: a 3:4 frame as wide as the text column */
+.hero-inner {
+  width: 100%; /* fill the column so the photo row has room; aligns with sections */
 }
-.photo img {
+.hero {
+  padding: 2rem 0;
+}
+/* 80% of the column on phones, capped at 24rem on bigger screens */
+.hero-photo {
+  width: min(80%, 24rem);
+  margin-top: 2.5rem;
+}
+.hero-photo img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
 }

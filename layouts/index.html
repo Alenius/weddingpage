@@ -4,36 +4,22 @@
     <p class="date">18 september 2027 · Litslena bygdegård</p>
     <h1>{{ site.Title }}</h1>
     <nav>
-      <a href="#schedule">Schema</a>
-      <a href="#venue">Plats</a>
-      <a href="#rsvp">OSA</a>
+      {{/* One link per "# Heading" in content/_index.md */}}
+      {{ range .Fragments.Headings }}
+        <a href="#{{ .ID }}">{{ .Title | plainify }}</a>
+      {{ end }}
     </nav>
+    <div class="hero-photo">
+      {{/* sizes must match .hero-photo width in main.css */}}
+      {{ partial "photo.html" (dict "src" "engagement.jpeg" "alt" "Elin och Adam visar upp förlovningsringen" "sizes" "(min-width: 32rem) 24rem, calc(0.8 * (100vw - 2rem))" "eager" true) }}
+    </div>
   </div>
 </header>
 
-{{ partial "photo.html" (dict "src" "uyuni.jpeg" "alt" "Elin och Adam på saltöknen Salar de Uyuni i solnedgången") }}
-
 <main>
-  <section id="schedule">
-    <h2>Schema</h2>
-    <ul>
-      <li><strong>14:00</strong> Ceremony</li>
-      <li><strong>16:00</strong> Dinner</li>
-      <li><strong>20:00</strong> Party</li>
-    </ul>
-  </section>
-
-  <section id="venue">
-    <h2>Plats</h2>
-    <p>Plats name, address.</p>
-    <p>Directions, parking, accommodation.</p>
-  </section>
-
-  <section id="rsvp">
-    <h2>OSA</h2>
-    <p>Svara innan 1:a maj 2026.</p>
-    {{/* Replace the href with your form link (Google Forms, Tally, Formspree) */}}
-    <a class="button" href="#">Open OSA form</a>
+  {{/* Text lives in content/_index.md */}}
+  <section class="page-text">
+    {{ .Content }}
   </section>
 </main>
 
