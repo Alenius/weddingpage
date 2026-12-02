@@ -5,11 +5,14 @@
 
 # Allmän info
 
-I september 2027 kommer vi gifta oss och ni är så välkomna! Mer info och OSA kommer lite närmre den stora dagen. Vi la alla pengar på resan till latinamerika, så det blir inget jävla lyxbröllop. Förvänta er enkel mat men mycket dryck.
+Den 18:e september 2027 kommer vi gifta oss och du är så välkommen! Mer info och OSA kommer lite närmre den stora dagen. Det blir inget märkvärdigt bröllop, det kommer att bjudas på enkel mat men mycket dryck.
+
+# Plats
+Vigsel och fest kommer att vara på/kring Litslena bygdegård. Exakt adress är [Åbyvägen 3, 749 51 Grillby(🔥)](https://maps.app.goo.gl/WU236SjKWPyL3kKT6)
 
 # Boende
 
-Vi kommer inte att ha kontakt med hotell eller liknande så boende får ni ordna själv. Närmast är Enköping men Uppsala fungerar alltid.
+Vi kommer inte att ha kontakt med hotell eller liknande så behöver ni det får ni ordna det själva. Närmast är Enköping men Uppsala fungerar alltid.
 
 # Transport
 
@@ -17,8 +20,8 @@ Vi kommer inte att ha kontakt med hotell eller liknande så boende får ni ordna
 
 Litslena bygdegård ligger med bil ca
 
+* 10 minuter från Enköping
 * 40 minuter från Uppsala
-* 12 minuter från Enköping
 * 50 minuter från Stockholm Central
 
 ## Kollektivtrafik

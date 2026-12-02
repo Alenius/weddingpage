@@ -83,12 +83,21 @@ ul {
   list-style: disc;
   padding-left: 1.25rem;
 }
+/* Spacing in the main text: between sections (h2), sub-headings (h3)
+   and paragraphs */
 .page-text h2 {
-  margin-top: 3rem;
+  margin: 2rem 0 0.5rem;
+}
+.page-text h2:first-child {
+  margin-top: 0;
+}
+.page-text p,
+.page-text ul {
+  margin: 0.5rem 0;
 }
 h3 {
   font-weight: 400;
-  margin-bottom: 0.25rem;
+  margin: 1rem 0 0.25rem;
 }
 h3 + p {
   margin-top: 0;
@@ -141,4 +150,9 @@ footer {
   height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
+}
+
+/* Date and venue each stay on one line; a narrow screen breaks between them */
+.date span {
+  white-space: nowrap;
 }
