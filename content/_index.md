@@ -12,7 +12,7 @@ Vigsel och fest kommer att vara på/kring Litslena bygdegård. Exakt adress är 
 
 # Boende
 
-Vi kommer inte att ha kontakt med hotell eller liknande så behöver ni det får ni ordna det själva. Närmast är Enköping men Uppsala fungerar alltid.
+Vi kommer inte att ha kontakt med hotell eller liknande så behövs boende får ni ordna det själva. Närmast är Enköping men Uppsala fungerar alltid.
 
 # Transport
 
