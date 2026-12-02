@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.Title }}</title>
+  {{- if eq .Type "invite" }}
+  {{/* Personal invite pages: keep them out of search engines */}}
+  <meta name="robots" content="noindex, nofollow">
+  {{- end }}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   {{/* Process the stylesheet with Hugo Pipes: minify + cache-busting hash */}}
   {{ $css := resources.Get "css/main.css" | minify | fingerprint }}

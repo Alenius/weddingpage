@@ -1,0 +1,21 @@
+# One [[invite]] block per invitation.
+# The page URL is the first 8 characters of a SHA-256 hash of `names`,
+# e.g. https://elinochadam.se/3f9a1c2e/ . Run `hugo list all` to see each URL.
+# Changing `names` changes the URL. To pin a URL, set `slug = "..."`.
+# `text` is Markdown.
+
+[[invite]]
+names = "Anna och Erik"
+text = """
+Kära Anna och Erik!
+
+Vi vill så gärna att ni firar med oss.
+"""
+
+[[invite]]
+names = "Kalle"
+text = """
+Hej Kalle!
+
+Det här är en exempeltext.
+"""

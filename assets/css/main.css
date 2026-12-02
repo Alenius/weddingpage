@@ -97,3 +97,14 @@ footer {
   padding: 3rem max(1rem, calc((100% - var(--max-width)) / 2 + 1rem));
   font-size: 0.9rem;
 }
+
+/* Personal invite pages: shorter hero, smaller title */
+.hero-invite {
+  min-height: 50svh;
+}
+.hero-invite h1 {
+  font-size: clamp(2.5rem, 9vw, 5rem);
+}
+.invite-text {
+  font-size: 1.15rem;
+}

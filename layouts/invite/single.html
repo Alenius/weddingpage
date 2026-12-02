@@ -1,0 +1,19 @@
+{{ define "main" }}
+<header class="hero hero-invite">
+  <div class="hero-inner">
+    <p class="date">18 september 2027 · Litslena bygdegård</p>
+    <h1>{{ .Title }}</h1>
+  </div>
+</header>
+
+<main>
+  <section class="invite-text">
+    {{ .Content }}
+    <p><a class="button" href="{{ site.Home.RelPermalink }}">Till bröllopssidan</a></p>
+  </section>
+</main>
+
+<footer>
+  Välkomna alla gullisar!!
+</footer>
+{{ end }}

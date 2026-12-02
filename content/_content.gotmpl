@@ -1,0 +1,12 @@
+{{/* One page per invite in data/invites.toml, served at /<hash>/ */}}
+{{ range hugo.Data.invites.invite }}
+  {{ $slug := .slug | default (substr (sha256 .names) 0 8) }}
+  {{ $.AddPage (dict
+    "path" $slug
+    "kind" "page"
+    "type" "invite"
+    "title" .names
+    "content" (dict "mediaType" "text/markdown" "value" .text)
+    "sitemap" (dict "disable" true)
+  ) }}
+{{ end }}
