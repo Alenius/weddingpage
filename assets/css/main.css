@@ -1,9 +1,21 @@
 /* Design tokens: change these to restyle the whole page */
 :root {
   --bg: #fdfaf6;
+  --bg-alt: #f1e8db; /* bottom of the hero gradient, footer */
   --text: #2b2b2b;
   --accent: #9c7a4d;
   --max-width: 40rem;
+  color-scheme: light dark; /* scrollbars etc. follow the mode too */
+}
+
+/* Dark mode: used automatically when the visitor's device is set to dark */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1915;
+    --bg-alt: #2a241d;
+    --text: #e9e3da;
+    --accent: #cda86f;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -28,7 +40,7 @@ html { scroll-behavior: smooth; }
   min-height: 100svh;
   display: flex;
   align-items: center;
-  background: linear-gradient(180deg, var(--bg) 0%, #f1e8db 100%);
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%);
 }
 .hero-inner, section {
   max-width: var(--max-width);
@@ -116,7 +128,7 @@ h3 + p {
 }
 
 footer {
-  background: #f1e8db;
+  background: var(--bg-alt);
   padding: 3rem max(1rem, calc((100% - var(--max-width)) / 2 + 1rem));
   font-size: 0.9rem;
 }
