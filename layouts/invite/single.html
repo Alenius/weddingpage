@@ -1,15 +1,22 @@
 {{ define "main" }}
 <header class="hero hero-invite">
   <div class="hero-inner">
-    <p class="date"><span>18 september 2027</span> · <span>Litslena bygdegård</span></p>
+    <p class="date">Varmt {{ cond .Params.plural "välkomna" "välkommen" }}</p>
     <h1>{{ .Title }}</h1>
   </div>
 </header>
 
-<main>
+<main class="invite-main">
   <section class="invite-text">
     {{ .Content }}
-    <p><a class="button" href="{{ site.Home.RelPermalink }}">Till bröllopssidan</a></p>
+  </section>
+
+  {{/* Sits at the bottom of the page, just above the footer */}}
+  <section class="invite-more">
+    <div class="invite-more-inner">
+      <p>Allmän information om bröllopet finns på huvudsidan</p>
+      <a class="button" href="{{ site.Home.RelPermalink }}">Till bröllopssidan</a>
+    </div>
   </section>
 </main>
 

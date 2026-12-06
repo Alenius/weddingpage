@@ -1,21 +1,34 @@
 # One [[invite]] block per invitation.
-# The page URL is the first 8 characters of a SHA-256 hash of `names`,
-# e.g. https://elinochadam.se/3f9a1c2e/ . Run `hugo list all` to see each URL.
-# Changing `names` changes the URL. To pin a URL, set `slug = "..."`.
-# `text` is Markdown.
+# `slug` is the page address, e.g. https://elinochadam.se/wbjpgy/
+# Every invite needs its own; the build stops if one is missing or repeated.
+# Make a new random one with:
+#   python3 -c "import secrets;print(''.join(secrets.choice('abcdefghjkmnpqrstuvwxyz23456789') for _ in range(6)))"
+# (no 0/o, 1/l/i, so it's easy to read and type)
+# `names` is the page heading. `text` is Markdown.
+# The header says "Varmt välkomna" when `names` has " och ", "&" or a comma,
+# otherwise "Varmt välkommen". To override, add e.g. `guests = 2` (or 1).
 
 [[invite]]
-names = "Anna och Erik"
+slug = "markusmatilda"
+names = "Markus och Matilda"
 text = """
-Kära Anna och Erik!
+Hej!
 
 Vi vill så gärna att ni firar med oss.
 """
 
 [[invite]]
-names = "Kalle"
+slug = "adamhilda"
+names = "Adam och Hilda"
 text = """
-Hej Kalle!
+¡Hola y bienvenidos a nuestra boda!
 
-Det här är en exempeltext.
+Vi kommer inte att bjuda på cuy som ni gjorde men trevligt kan det bli i alla fall! 
+"""
+
+[[invite]]
+slug = "iliam"
+names = "Iliam"
+text = """
+Hoppas att detta kommer bli roligare än mek 2 plugg i ditt kök. Jag kommer inte fixa några gifflar tyvärr dock, men å andra sidan behöver du inte göra någon hummus till alla. 
 """

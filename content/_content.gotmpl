@@ -1,12 +1,24 @@
-{{/* One page per invite in data/invites.toml, served at /<hash>/ */}}
+{{/* One page per invite in data/invites.toml, served at /<slug>/ */}}
+{{ $seen := dict }}
 {{ range hugo.Data.invites.invite }}
-  {{ $slug := .slug | default (substr (sha256 .names) 0 8) }}
-  {{ $.AddPage (dict
-    "path" $slug
-    "kind" "page"
-    "type" "invite"
-    "title" .names
-    "content" (dict "mediaType" "text/markdown" "value" .text)
-    "sitemap" (dict "disable" true)
-  ) }}
+  {{ if not .slug }}
+    {{ errorf "invites.toml: invite %q has no slug" .names }}
+  {{ else if index $seen .slug }}
+    {{ errorf "invites.toml: slug %q is used by both %q and %q" .slug (index $seen .slug) .names }}
+  {{ else }}
+    {{ $seen = merge $seen (dict .slug .names) }}
+    {{/* Several guests if `guests` says so, otherwise if the names
+         contain " och ", "&" or a comma */}}
+    {{ $plural := findRE `(?i) och |&|,` .names | len | lt 0 }}
+    {{ with .guests }}{{ $plural = gt . 1 }}{{ end }}
+    {{ $.AddPage (dict
+      "path" .slug
+      "kind" "page"
+      "type" "invite"
+      "title" .names
+      "content" (dict "mediaType" "text/markdown" "value" .text)
+      "sitemap" (dict "disable" true)
+      "params" (dict "plural" $plural)
+    ) }}
+  {{ end }}
 {{ end }}

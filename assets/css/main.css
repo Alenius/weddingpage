@@ -26,6 +26,13 @@ body {
   color: var(--text);
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
+  /* Keep the footer at the bottom of the screen on short pages (invites) */
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
 }
 
 /* Hero */
@@ -134,14 +141,34 @@ footer {
 }
 
 /* Personal invite pages: shorter hero, smaller title */
-.hero-invite {
-  min-height: 50svh;
+.hero.hero-invite {
+  min-height: 0;          /* just as tall as its content */
+  padding: 5rem 0 1rem;   /* room at the top, little below the accent line */
 }
 .hero-invite h1 {
   font-size: clamp(2.5rem, 9vw, 5rem);
 }
 .invite-text {
   font-size: 1.15rem;
+}
+/* Link to the main page: pushed to the bottom, with a thin line above */
+.invite-main {
+  display: flex;
+  flex-direction: column;
+}
+.invite-main > section {
+  width: 100%; /* keep full column width inside the flex layout */
+}
+.invite-more {
+  margin-top: auto;
+  padding-top: 0;
+}
+.invite-more-inner {
+  border-top: 1px solid var(--accent);
+  padding-top: 1rem;
+}
+.invite-more p {
+  margin: 0 0 1rem;
 }
 
 /* Photo inside the hero: a 3:4 frame as wide as the text column */
