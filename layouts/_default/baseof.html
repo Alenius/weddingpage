@@ -7,6 +7,10 @@
   {{- if eq .Type "invite" }}
   {{/* Personal invite pages: keep them out of search engines */}}
   <meta name="robots" content="noindex, nofollow">
+  {{/* Script font for "Varmt välkommen/välkomna", only those letters */}}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&text=Varmt%20v%C3%A4lkommena&display=swap">
   {{- end }}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   {{/* Process the stylesheet with Hugo Pipes: minify + cache-busting hash */}}

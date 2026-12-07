@@ -146,29 +146,23 @@ footer {
   padding: 5rem 0 1rem;   /* room at the top, little below the accent line */
 }
 .hero-invite h1 {
-  font-size: clamp(2.5rem, 9vw, 5rem);
+  font-size: clamp(2.5rem, 9vw, 3.75rem); /* 40px on phones, at most 60px */
 }
 .invite-text {
   font-size: 1.15rem;
 }
-/* Link to the main page: pushed to the bottom, with a thin line above */
-.invite-main {
-  display: flex;
-  flex-direction: column;
+/* OSA / main-page note after the invite text: a bit smaller, in italics */
+.invite-note {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
 }
-.invite-main > section {
-  width: 100%; /* keep full column width inside the flex layout */
+.invite-note p {
+  margin: 0.25rem 0;
 }
-.invite-more {
-  margin-top: auto;
-  padding-top: 0;
-}
-.invite-more-inner {
-  border-top: 1px solid var(--accent);
-  padding-top: 1rem;
-}
-.invite-more p {
-  margin: 0 0 1rem;
+.invite-note .button {
+  margin-top: 0.75rem;
+  font-style: normal; /* the button itself isn't italic */
 }
 
 /* Photo inside the hero: a 3:4 frame as wide as the text column */
@@ -194,4 +188,40 @@ footer {
 /* Date and venue each stay on one line; a narrow screen breaks between them */
 .date span {
   white-space: nowrap;
+}
+
+/* Optional picture under the invite text */
+.invite-photo {
+  width: min(72%, 20rem);
+  margin-top: 1.5rem;
+}
+.invite-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Invite header: space under the two info lines, and the greeting in a
+   handwritten script so it reads as a greeting, not information */
+.hero-invite .date {
+  margin-bottom: 1.75rem; /* separates the info lines from greeting + names */
+  font-size: 0.9rem;      /* same small size as the note and footer */
+}
+.hero-invite .welcome {
+  margin: 0;
+  font-family: "Great Vibes", Georgia, serif;
+  font-size: 1.625rem; /* script reads small, so a bit larger */
+  line-height: 1.1;
+  color: var(--accent);
+}
+.hero-invite .welcome + h1 {
+  margin-top: 0.2rem; /* closer to the greeting than the default 0.5rem */
+}
+
+/* "Vi gifter oss!" in the invite header: the announcement, set apart from
+   the date and venue by text colour and a small gap */
+.hero-invite .announce {
+  display: block;
+  margin-bottom: 0.5em;
+  color: var(--text);
 }

@@ -7,6 +7,9 @@
 # `names` is the page heading. `text` is Markdown.
 # The header says "Varmt välkomna" when `names` has " och ", "&" or a comma,
 # otherwise "Varmt välkommen". To override, add e.g. `guests = 2` (or 1).
+# Optional picture below the text: put it in assets/invites/ and add
+#   image = "iliam.jpeg"
+#   image_alt = "Short description of the picture"   (optional)
 
 [[invite]]
 slug = "markusmatilda"
@@ -29,6 +32,23 @@ Vi kommer inte att bjuda på cuy som ni gjorde men trevligt kan det bli i alla f
 [[invite]]
 slug = "iliam"
 names = "Iliam"
+image = "iliam.jpeg"
 text = """
-Hoppas att detta kommer bli roligare än mek 2 plugg i ditt kök. Jag kommer inte fixa några gifflar tyvärr dock, men å andra sidan behöver du inte göra någon hummus till alla. 
+Hoppas att detta kommer bli roligare än mek 2 plugg i ditt kök. Jag kommer inte fixa några gifflar tyvärr dock, men å andra sidan behöver du inte göra hummus till alla. 
+"""
+
+[[invite]]
+slug = "ludvigrebecka"
+names = "Ludvig och Rebecka"
+image = "" 
+text = """
+Vi släpper tydligen in vilka bagare som helst! Kommer att damma på dansgolvet
+"""
+
+[[invite]]
+slug = "rickardlavin"
+names = "Rickard och Lavin"
+image = "rickard.jpeg" 
+text = """
+Tyvärr missade vi erat bröllop men nu kan vi ta revansch! Skönt att få lite mer djup på norrlandsbänken, ni får visa sörlänningarna vad som gäller. 
 """

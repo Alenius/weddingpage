@@ -19,7 +19,14 @@
     {{ $jpeg = $jpeg | append (printf "%s %dw" $j.RelPermalink .) }}
   {{ end }}
 {{ end }}
-{{ $fallback := $img.Resize "800x jpg q80" }}
+{{/* Small originals: use their own width instead of scaling up */}}
+{{ if not $webp }}
+  {{ $w := printf "%dx webp q80" $img.Width | $img.Resize }}
+  {{ $j := printf "%dx jpg q80" $img.Width | $img.Resize }}
+  {{ $webp = slice (printf "%s %dw" $w.RelPermalink $img.Width) }}
+  {{ $jpeg = slice (printf "%s %dw" $j.RelPermalink $img.Width) }}
+{{ end }}
+{{ $fallback := printf "%dx jpg q80" (math.Min 800 $img.Width | int) | $img.Resize }}
 <picture>
   <source type="image/webp" srcset="{{ delimit $webp ", " }}" sizes="{{ $sizes }}">
   <img src="{{ $fallback.RelPermalink }}"

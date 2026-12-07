@@ -1,7 +1,8 @@
 {{ define "main" }}
 <header class="hero hero-invite">
   <div class="hero-inner">
-    <p class="date">Varmt {{ cond .Params.plural "välkomna" "välkommen" }}</p>
+    <p class="date"><span class="announce">Vi gifter oss!</span>18:e september 2027<br>Litslena Bygdegård</p>
+    <p class="welcome">Varmt {{ cond .Params.plural "välkomna" "välkommen" }}</p>
     <h1>{{ .Title }}</h1>
   </div>
 </header>
@@ -9,18 +10,20 @@
 <main class="invite-main">
   <section class="invite-text">
     {{ .Content }}
-  </section>
-
-  {{/* Sits at the bottom of the page, just above the footer */}}
-  <section class="invite-more">
-    <div class="invite-more-inner">
-      <p>Allmän information om bröllopet finns på huvudsidan</p>
-      <a class="button" href="{{ site.Home.RelPermalink }}">Till bröllopssidan</a>
+    <div class="invite-note">
+      <p>Anmälan med OSA kommer om ett par månader.</p>
+      <a class="button" href="{{ site.Home.RelPermalink }}">All info här</a>
     </div>
+    {{ with .Params.image }}
+      <div class="invite-photo">
+        {{/* sizes must match .invite-photo width in main.css */}}
+        {{ partial "photo.html" (dict "src" . "alt" ($.Params.image_alt | default "") "sizes" "(min-width: 30rem) 20rem, calc(0.72 * (100vw - 2rem))") }}
+      </div>
+    {{ end }}
   </section>
 </main>
 
 <footer>
-  Välkomna alla gullisar!!
+  Vad kul det ska bli!!
 </footer>
 {{ end }}

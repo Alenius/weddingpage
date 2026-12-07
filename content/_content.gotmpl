@@ -11,6 +11,16 @@
          contain " och ", "&" or a comma */}}
     {{ $plural := findRE `(?i) och |&|,` .names | len | lt 0 }}
     {{ with .guests }}{{ $plural = gt . 1 }}{{ end }}
+    {{/* Optional picture under the text: a file name in assets/invites/ */}}
+    {{ $image := "" }}
+    {{ with .image }}
+      {{ $path := path.Join "invites" . }}
+      {{ if resources.Get $path }}
+        {{ $image = $path }}
+      {{ else }}
+        {{ errorf "invites.toml: image %q not found in assets/invites/" . }}
+      {{ end }}
+    {{ end }}
     {{ $.AddPage (dict
       "path" .slug
       "kind" "page"
@@ -18,7 +28,7 @@
       "title" .names
       "content" (dict "mediaType" "text/markdown" "value" .text)
       "sitemap" (dict "disable" true)
-      "params" (dict "plural" $plural)
+      "params" (dict "plural" $plural "image" $image "image_alt" .image_alt)
     ) }}
   {{ end }}
 {{ end }}
