@@ -23,10 +23,11 @@ Vi vill så gärna att ni firar med oss.
 [[invite]]
 slug = "adamhilda"
 names = "Adam och Hilda"
+image = "adam.jpg"
 text = """
 ¡Hola y bienvenidos a nuestra boda!
 
-Vi kommer inte att bjuda på cuy som ni gjorde men trevligt kan det bli i alla fall! 
+Vi kommer inte att bjuda på cuy som ni gjorde men trevligt kan det bli i alla fall! Och Adam, du kan väl klä upp dig för en gångs skull... Skickar med stiltips här nedan!
 """
 
 [[invite]]
@@ -40,9 +41,9 @@ Hoppas att detta kommer bli roligare än mek 2 plugg i ditt kök. Jag kommer int
 [[invite]]
 slug = "ludvigrebecka"
 names = "Ludvig och Rebecka"
-image = "" 
+image = "ludde.jpg"
 text = """
-Vi släpper tydligen in vilka bagare som helst! Kommer att damma på dansgolvet
+Hoppas Ludde kör samma bröllopssvid som på bilden nedan när vi skulle spela på bröllop i Skåne. Då är det nära till sviden som kördes på åkern utanför Litslena en gång i tiden. Kanske blir favorit i repris!
 """
 
 [[invite]]
@@ -50,5 +51,5 @@ slug = "rickardlavin"
 names = "Rickard och Lavin"
 image = "rickard.jpeg" 
 text = """
-Tyvärr missade vi erat bröllop men nu kan vi ta revansch! Skönt att få lite mer djup på norrlandsbänken, ni får visa sörlänningarna vad som gäller. 
+Tyvärr missade vi ert bröllop men nu kan vi ta revansch! Skönt att få lite mer djup på norrlandsbänken, ni får visa sörlänningarna vad som gäller. 
 """
