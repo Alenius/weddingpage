@@ -14,7 +14,10 @@
 <main class="invite-main">
   <section class="invite-text">
     {{ .Content }}
-    {{ template "invite-note" . }}
+    <div class="invite-note">
+      <p>Anmälan med OSA och mer information kommer om ett par månader. Det vi vet just nu hittar ni på huvudsidan.</p>
+      <a class="button" href="{{ site.Home.RelPermalink }}">Till huvudsidan</a>
+    </div>
     {{ with .Params.image }}
       {{/* Landscape pictures get their own, wider sizing (see .invite-photo-wide
            in main.css); `sizes` must match those widths */}}
