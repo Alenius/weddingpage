@@ -1,4 +1,4 @@
-{{/* One page per invite in data/invites.toml, served at /<slug>/ */}}
+{{/* One page per invite in data/invites.toml, served at /<slug> */}}
 {{ $seen := dict }}
 {{ range hugo.Data.invites.invite }}
   {{ if not .slug }}
@@ -21,8 +21,11 @@
         {{ errorf "invites.toml: image %q not found in assets/invites/" . }}
       {{ end }}
     {{ end }}
+    {{/* Written as /<slug>.html so the address is /<slug> with no
+         trailing slash (GitHub Pages serves slug.html for /slug) */}}
     {{ $.AddPage (dict
       "path" .slug
+      "url" (printf "/%s.html" .slug)
       "kind" "page"
       "type" "invite"
       "title" .names

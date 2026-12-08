@@ -3,3 +3,4 @@
 
 # Hugo image-processing cache
 /resources/
+.DS_store
