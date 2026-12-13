@@ -5,7 +5,9 @@
 
 # Allmän info
 
-Den 18:e september 2027 kommer vi gifta oss och du är så välkommen! Mer info och OSA kommer lite närmre den stora dagen. Det blir inget märkvärdigt bröllop, det kommer att bjudas på enkel mat men mycket dryck.
+Den 18:e september 2027 gifter vi oss! Mer info och OSA kommer lite närmre den stora dagen. Det kommer att bjudas på enkel mat och mycket dryck.
+
+Ammande barn är välkomna, men de lite större får stanna hemma.
 
 # Plats
 Vigsel och fest kommer att vara på/kring Litslena bygdegård. Exakt adress är [Åbyvägen 3, 749 51 Grillby(🔥)](https://maps.app.goo.gl/WU236SjKWPyL3kKT6)
@@ -23,6 +25,7 @@ Litslena bygdegård ligger med bil ca
 * 10 minuter från Enköping
 * 40 minuter från Uppsala
 * 50 minuter från Stockholm Central
+* 407 minuter från Umeå (jävlar va långt)
 
 ## Kollektivtrafik
 

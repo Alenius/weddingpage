@@ -6,7 +6,7 @@
 # (no 0/o, 1/l/i, so it's easy to read and type)
 # `names` is the page heading. `text` is Markdown.
 # The header says "Varmt välkomna" when `names` has " och ", "&" or a comma,
-# otherwise "Varmt välkommen". To override, add e.g. `guests = 2` (or 1).
+# otherwise "Varmt välkommen".
 # Optional picture below the text: put it in assets/invites/ and add
 #   image = "iliam.jpeg"
 #   image_alt = "Short description of the picture"   (optional)
@@ -20,16 +20,143 @@ names = "Gustav"
 
 [[invite]]
 slug = "carljohan"
-names = "Carl Johan"
+names = "Carl-Johan"
+
+[[invite]]
+slug = "jannehelena"
+names = "Janne och Helena"
+
+[[invite]]
+slug = "emeliepatrik"
+names = "Emelie och Patrik"
+
+[[invite]]
+slug = "martin"
+names = "Martin"
+
+[[invite]]
+slug = "lasseasaisak"
+names = "Lasse, Åsa och Isak"
+
+[[invite]]
+slug = "tostesara"
+names = "Toste och Sara"
+
+[[invite]]
+slug = "ellenviktor"
+names = "Ellen och Viktor"
+
+[[invite]]
+slug = "clara"
+names = "Clara"
+
+[[invite]]
+slug = "elsaoscar"
+names = "Elsa och Oscar"
+
+[[invite]]
+slug = "corneliamicke"
+names = "Cornelia och Micke"
+
+[[invite]]
+slug = "dessan"
+names = "Dessan"
+
+[[invite]]
+slug = "hakan"
+names = "Håkan"
+
+[[invite]]
+slug = "emilsara"
+names = "Emil och Sara"
+
+[[invite]]
+slug = "monalisadaniel"
+names = "Monalisa och Daniel"
+
+[[invite]]
+slug = "simon"
+names = "Simon"
+
+[[invite]]
+slug = "feliciaeric"
+names = "Felicia och Eric"
+
+[[invite]]
+slug = "erikclara"
+names = "Erik och Clara"
+
+[[invite]]
+slug = "corneliaemil"
+names = "Cornelia och Emil"
+
+[[invite]]
+slug = "adrianmaja"
+names = "Adrian och Maja"
+
+[[invite]]
+slug = "albin"
+names = "Albin"
+
+[[invite]]
+slug = "jakobkarro"
+names = "Jakob och Karro"
+
+[[invite]]
+slug = "stoffe"
+names = "Stoffe"
+
+[[invite]]
+slug = "ivanaolle"
+names = "Ivana och Olle"
+
+[[invite]]
+slug = "anna"
+names = "Anna"
+
+[[invite]]
+slug = "saraarvid"
+names = "Sara och Arvid"
+
+[[invite]]
+slug = "felixelsa"
+names = "Felix och Elsa"
+
+[[invite]]
+slug = "olle"
+names = "Dr. Olle"
+
+[[invite]]
+slug = "rozbe"
+names = "Rozbe"
+
+[[invite]]
+slug = "filip"
+names = "Filip"
+
+[[invite]]
+slug = "jabbe"
+names = "Jabbe"
+
+[[invite]]
+slug = "curtismai"
+names = "Curtis and Mai"
+
+[[invite]]
+slug = "carlfilipemelie"
+names = "Carl Filip och Emelie"
+
+[[invite]]
+slug = "linus"
+names = "Linus"
 
 # Personlig
 [[invite]]
 slug = "markusmatilda"
 names = "Markus och Matilda"
+image = "matildamarkus.jpg"
 text = """
-Hej!
-
-Vi vill så gärna att ni firar med oss.
+Vi gifter oss lagom till att ni firar diamantbröllop eller något. I brist på sommarfest i Opphem får det bli en höstfest i Litslena istället!  
 """
 
 [[invite]]
@@ -55,7 +182,7 @@ slug = "ludvigrebecka"
 names = "Ludvig och Rebecka"
 image = "ludde.jpg"
 text = """
-Hoppas Ludde kör samma bröllopssvid som på bilden nedan när vi skulle spela på bröllop i Skåne. Då är det nära till sviden som kördes på åkern utanför Litslena en gång i tiden. Kanske blir favorit i repris!
+Hoppas Ludde kör samma bröllopssvid som på bilden nedan när vi skulle spela på bröllop i Skåne. Ett annat alternativ är sviden som kördes på åkern utanför Litslena en gång i tiden. Kanske blir favorit i repris!
 """
 
 [[invite]]
@@ -83,19 +210,11 @@ Blir ingen McGröt på bröllopet, men Emanuel kanske tar med egen? Mössan får
 """
 
 [[invite]]
-slug = "matildamattis"
-names = "Matilda och Mattis"
-image = "troddan.jpg"
-text = """
-Bröllopet kommer att bli ett perfekt tillfälle för er hedersvästorbottningar att få träffa er ohederliga motpart (dvs min släkt). Skickar med en perfekt bröllopsfrisyr signerad Matilda 2015!
-"""
-
-[[invite]]
 slug = "erikaurban"
 names = "Erika och Urban"
 image = "erikaurban.jpg"
 text = """
-Till ert stora förtret blir det ingen surströmming till varmrätt som på bilden. Hoppas ni kommer ha ett fint bröllop trots det!
+Till er stora förtret blir det ingen surströmming till varmrätt som på bilden. Hoppas ni kommer ha en fin kväll trots det!
 """
 
 [[invite]]
@@ -103,16 +222,15 @@ slug = "david"
 names = "David"
 image = "david.jpg"
 text = """
-Vi får se om dina byxor pajar som förra gången man bjöd dig på fest. Ta med lite silvertejp utifall att. Får se om du rockar samma frilla som du gjorde 2015!
+Vi får se om dina byxor pajar som förra gången man bjöd dig på fest. Ta med lite silvertejp utifall att. Hoppas du rockar samma frilla som du gjorde 2015!
 """
 
 [[invite]]
 slug = "jeanette"
 names = "Jeanette"
 text = """
-Bim bumbop eller vad "mitt bröllop" nu hade blivit för Adam 5 år. Kul ska det bli i alla fall, du får spela faster-kortet för att få en extra bra plats.
+Bim bubop eller vad "mitt bröllop" nu hade blivit för Adam 5 år. Kul ska det bli i alla fall, du får spela faster-kortet för att få en extra bra plats.
 """
-
 
 [[invite]]
 slug = "joeljennifer"
@@ -151,7 +269,7 @@ slug = "dirkmalin"
 names = "Dirk och Malin"
 image = "dirk.jpg"
 text = """
-Tjolahopp din gamla vinhagga. Hoppas att du och Malin vill komma på vårat bröllop.
+Tjolahopp din gamla vinhagga. Hoppas att du och Malin vill komma på vårt bröllop.
 """
 
 [[invite]]
@@ -191,7 +309,7 @@ slug = "klara"
 names = "Klara"
 image = "klara.jpeg"
 text = """
-Tänk att dom här små tjejerna har tagit sig hela vägen hit och nu ska du vara best women på mitt bröllop. Du är bäst!
+Tänk att dom här små tjejerna har tagit sig hela vägen hit och nu ska du vara best woman på mitt bröllop. Du är bäst!
 """
 
 [[invite]]
@@ -231,7 +349,7 @@ slug = "kristinastefan"
 names = "Kristina och Stefan"
 image = "stefankristina.jpg"
 text = """
-Det visar sig att man inte vara förlovad i 16 år innan man gifter sig. Hoppas ni har någon dag över mellan alla resor för att klämma in oss!
+Det visar sig att man inte behöver vara förlovad i 16 år innan man gifter sig. Hoppas ni har någon dag över mellan alla resor för att klämma in oss!
 """
 
 [[invite]]
@@ -249,3 +367,20 @@ image = "torax2.jpg"
 text = """
 Den här kvällen står jag längst upp på pallen! Om ni inte kommer får ni med du-vet-vem att göra.
 """
+
+[[invite]]
+slug = "henkeemma"
+names = "Henke och Emma"
+image = "henke.jpg"
+text = """
+Cyka blyat! Packa tripoloskin och vodkan för vi vill ha rysk ravestäming! 
+"""
+
+[[invite]]
+slug = "ludvigamanda"
+names = "Ludvig och Amanda"
+image = "rostvik.jpg"
+text = """
+Vi ser till att ta med silvertejpen så man kan köra lite irish handcuffs under bröllopet om man vill!
+"""
+
