@@ -1,5 +1,5 @@
 # One [[invite]] block per invitation.
-# `slug` is the page address, e.g. https://elinochadam.se/wbjpgy/
+# `slug` is the page address, e.g. https://elinochadam.se/wbjpgy
 # Every invite needs its own; the build stops if one is missing or repeated.
 # Make a new random one with:
 #   python3 -c "import secrets;print(''.join(secrets.choice('abcdefghjkmnpqrstuvwxyz23456789') for _ in range(6)))"
@@ -10,7 +10,19 @@
 # Optional picture below the text: put it in assets/invites/ and add
 #   image = "iliam.jpeg"
 #   image_alt = "Short description of the picture"   (optional)
+# Leave out `text` (and `image`) for a short page: just the header, the
+# note with the button to the main page, and the footer.
 
+# generiska
+[[invite]]
+slug = "gustav"
+names = "Gustav"
+
+[[invite]]
+slug = "carljohan"
+names = "Carl Johan"
+
+# Personlig
 [[invite]]
 slug = "markusmatilda"
 names = "Markus och Matilda"
@@ -52,4 +64,188 @@ names = "Rickard och Lavin"
 image = "rickard.jpeg" 
 text = """
 Tyvärr missade vi ert bröllop men nu kan vi ta revansch! Skönt att få lite mer djup på norrlandsbänken, ni får visa sörlänningarna vad som gäller. 
+"""
+
+[[invite]]
+slug = "carrojocke"
+names = "Carro och Stålis"
+image = "carrojocke.jpg"
+text = """
+Vissa kommer in med fin mahognybåt på sitt bröllop, och andra bjuder på bigpack-glass till efterrätt. Vissa har bröllopet på Lidingö och andra i Enköpings bonnigaste håla. Det är skillnad på folk och folk men vi hoppas i alla fall att ni kan sänka er till vår nivå för en kväll!
+"""
+
+[[invite]]
+slug = "emanuelkatrin"
+names = "Emanuel och Katrin"
+image = "emanuel.jpg"
+text = """
+Blir ingen McGröt på bröllopet, men Emanuel kanske tar med egen? Mössan får dock stanna hemma. Katrins österbottniska energi kommer att vara perfekt motvikt till alla jävla västerbottningar som också är inbjudna.
+"""
+
+[[invite]]
+slug = "matildamattis"
+names = "Matilda och Mattis"
+image = "troddan.jpg"
+text = """
+Bröllopet kommer att bli ett perfekt tillfälle för er hedersvästorbottningar att få träffa er ohederliga motpart (dvs min släkt). Skickar med en perfekt bröllopsfrisyr signerad Matilda 2015!
+"""
+
+[[invite]]
+slug = "erikaurban"
+names = "Erika och Urban"
+image = "erikaurban.jpg"
+text = """
+Till ert stora förtret blir det ingen surströmming till varmrätt som på bilden. Hoppas ni kommer ha ett fint bröllop trots det!
+"""
+
+[[invite]]
+slug = "david"
+names = "David"
+image = "david.jpg"
+text = """
+Vi får se om dina byxor pajar som förra gången man bjöd dig på fest. Ta med lite silvertejp utifall att. Får se om du rockar samma frilla som du gjorde 2015!
+"""
+
+[[invite]]
+slug = "jeanette"
+names = "Jeanette"
+text = """
+Bim bumbop eller vad "mitt bröllop" nu hade blivit för Adam 5 år. Kul ska det bli i alla fall, du får spela faster-kortet för att få en extra bra plats.
+"""
+
+
+[[invite]]
+slug = "joeljennifer"
+names = "Joel och Jennifer"
+image = "joel.jpg"
+text = """
+Tyvärr vart bröllopet inte i Västerbotten. Trots mycket propsande för att det skulle äga rum i Istermyrliden så ville en av oss inte det... Och Joel, om du funderade på att komma klädd som på bilden, rebusrally anno 2014, får du vända hem igen.
+"""
+
+[[invite]]
+slug = "patrikadine"
+names = "Patrik och Adine"
+image = "patrik.jpg"
+text = """
+Det hade ju varit fint att ha vigseln på en fjälltopp, tyvärr vart det lite knepigt logistiskt. Hoppas att vi får en lika fin solnedgång som på bilden när vi fiskade i stugan (men myggen klarar vi oss utan)
+"""
+
+[[invite]]
+slug = "magnuslovisa"
+names = "Magnus och Lovisa"
+image = "magnus.jpg"
+text = """
+Packa pipan och ravehumöret! Nu jävlar blir det fest. Det är inte så långt mellan Stockholm och Litslena men man vet ju sedan gammalt att Magnus aldrig bangar på en road trip.
+"""
+
+[[invite]]
+slug = "johnhanna"
+names = "John och Hanna"
+image = "john.jpg"
+text = """
+I mina telefonanteckningar har jag två gamla citat sparade från John under festkvällar tidigt 2010-tal (se nedan). Man kan ju bara hoppas att bröllopet kan bli en inspirationskälla för fler odödliga sägningar! 
+"""
+
+[[invite]]
+slug = "dirkmalin"
+names = "Dirk och Malin"
+image = "dirk.jpg"
+text = """
+Tjolahopp din gamla vinhagga. Hoppas att du och Malin vill komma på vårat bröllop.
+"""
+
+[[invite]]
+slug = "erikfrida"
+names = "Erik och Frida"
+image = "erik.jpeg"
+text = """
+Hoppas att du kan bete dig och inte behandla all dryck så här på bröllopet. 
+"""
+
+[[invite]]
+slug = "gretapeter"
+names = "Greta och Peter"
+image = "greta.jpg"
+text = """
+Det löste sig för dom eviga singlarna till slut. Bäst att put a ring on him ASAP! 
+"""
+
+[[invite]]
+slug = "hampus"
+names = "Hampus"
+image = "hampus.jpeg"
+text = """
+Zigge zagge bing bong ska på bröllop. Du får jobba på plus-ettan så länge.
+"""
+
+[[invite]]
+slug = "mathias"
+names = "Mathias"
+image = "mathias.jpg"
+text = """
+Fram med finhatten igen för nu blir det bröllop!
+"""
+
+[[invite]]
+slug = "klara"
+names = "Klara"
+image = "klara.jpeg"
+text = """
+Tänk att dom här små tjejerna har tagit sig hela vägen hit och nu ska du vara best women på mitt bröllop. Du är bäst!
+"""
+
+[[invite]]
+slug = "jennyjonas"
+names = "Jenny och Jonas"
+image = "jenny.jpg"
+text = """
+Jag vet att ni saknar Simon men hoppas att Adam duger :/
+"""
+
+[[invite]]
+slug = "ellenlucas"
+names = "Ellen och Lucas"
+image = "ellen.jpeg"
+text = """
+Du hade inte blundat om det var en cheezeball.
+"""
+
+[[invite]]
+slug = "emmajonas"
+names = "Emma och Jonas"
+image = "emmajonas.jpg"
+text = """
+Vad KUL det är när folk BJUDER IN till sin bröllopsfest, eller hur?? 
+"""
+
+[[invite]]
+slug = "gustavrebecca"
+names = "Gustav och Rebecca"
+image = "gustav.jpeg"
+text = """
+2027 blir året då KINGARNA gifter sig! Det kommer att vara enkel mat men det blir i alla fall inte fyra dagar gammal tikka masala.
+"""
+
+[[invite]]
+slug = "kristinastefan"
+names = "Kristina och Stefan"
+image = "stefankristina.jpg"
+text = """
+Det visar sig att man inte vara förlovad i 16 år innan man gifter sig. Hoppas ni har någon dag över mellan alla resor för att klämma in oss!
+"""
+
+[[invite]]
+slug = "stinabernhard"
+names = "Stina och Bernhard"
+image = "stina.jpg"
+text = """
+Raka muscharna och ta fram finblåsorna för nu blir det fest!
+"""
+
+[[invite]]
+slug = "toraolle"
+names = "Tora och Olle"
+image = "torax2.jpg"
+text = """
+Den här kvällen står jag längst upp på pallen! Om ni inte kommer får ni med du-vet-vem att göra.
 """

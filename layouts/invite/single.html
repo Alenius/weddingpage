@@ -1,24 +1,34 @@
 {{ define "main" }}
-<header class="hero hero-invite">
+{{/* Without text or picture: no body, the note goes in the header */}}
+{{ $short := not (or .Content .Params.image) }}
+<header class="hero hero-invite{{ if $short }} hero-invite-short{{ end }}">
   <div class="hero-inner">
     <p class="date"><span class="announce">Vi gifter oss!</span>18:e september 2027<br>Litslena Bygdegård</p>
     <p class="welcome">Varmt {{ cond .Params.plural "välkomna" "välkommen" }}</p>
     <h1>{{ .Title }}</h1>
+    {{ if $short }}{{ template "invite-note" . }}{{ end }}
   </div>
 </header>
 
+{{ if not $short }}
 <main class="invite-main">
   <section class="invite-text">
     {{ .Content }}
-    <div class="invite-note">
-      <p>Anmälan med OSA och mer information kommer om ett par månader. Det vi vet just nu hittar ni på huvudsidan.</p>
-      <a class="button" href="{{ site.Home.RelPermalink }}">Till huvudsidan</a>
-    </div>
+    {{ template "invite-note" . }}
     {{ with .Params.image }}
-      <div class="invite-photo">
-        {{/* sizes must match .invite-photo width in main.css */}}
-        {{ partial "photo.html" (dict "src" . "alt" ($.Params.image_alt | default "") "sizes" "(min-width: 30rem) 20rem, calc(0.72 * (100vw - 2rem))") }}
-      </div>
+      {{/* Landscape pictures get their own, wider sizing (see .invite-photo-wide
+           in main.css); `sizes` must match those widths */}}
+      {{ $img := resources.Get . }}
+      {{ $ratio := div (float $img.Width) $img.Height }}
+      {{ if gt $ratio 1.1 }}
+        <div class="invite-photo invite-photo-wide" style="--ratio: {{ printf "%.3f" $ratio }}">
+          {{ partial "photo.html" (dict "src" . "alt" ($.Params.image_alt | default "") "sizes" "(min-width: 42rem) 38rem, calc(100vw - 2rem)") }}
+        </div>
+      {{ else }}
+        <div class="invite-photo">
+          {{ partial "photo.html" (dict "src" . "alt" ($.Params.image_alt | default "") "sizes" "(min-width: 30rem) 20rem, calc(0.72 * (100vw - 2rem))") }}
+        </div>
+      {{ end }}
     {{ end }}
   </section>
 </main>
@@ -26,4 +36,13 @@
 <footer>
   Vad kul det ska bli!!
 </footer>
+{{ end }}
+{{ end }}
+
+{{/* OSA note with the button to the main page */}}
+{{ define "invite-note" }}
+<div class="invite-note">
+  <p>Anmälan med OSA och mer information kommer om ett par månader. Det vi vet just nu hittar ni på huvudsidan.</p>
+  <a class="button" href="{{ site.Home.RelPermalink }}">Till huvudsidan</a>
+</div>
 {{ end }}

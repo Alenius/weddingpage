@@ -164,6 +164,12 @@ footer {
   margin-top: 0.75rem;
   font-style: normal; /* the button itself isn't italic */
 }
+/* Invite without text: the header fills the page down to the footer */
+.hero.hero-invite-short {
+  flex: 1;
+  align-items: flex-start;
+  padding-bottom: 3rem;
+}
 
 /* Photo inside the hero: a 3:4 frame as wide as the text column */
 .hero-inner {
@@ -194,6 +200,12 @@ footer {
 .invite-photo {
   width: min(72%, 20rem);
   margin-top: 1.5rem;
+}
+/* Landscape: aim for about 18rem tall (--ratio is width/height, set in
+   the template), at least as wide as a portrait photo, at most the
+   full text column */
+.invite-photo-wide {
+  width: min(100%, max(20rem, calc(var(--ratio) * 18rem)));
 }
 .invite-photo img {
   display: block;

@@ -29,7 +29,7 @@
       "kind" "page"
       "type" "invite"
       "title" .names
-      "content" (dict "mediaType" "text/markdown" "value" .text)
+      "content" (dict "mediaType" "text/markdown" "value" (.text | default ""))
       "sitemap" (dict "disable" true)
       "params" (dict "plural" $plural "image" $image "image_alt" .image_alt)
     ) }}
