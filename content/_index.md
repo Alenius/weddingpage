@@ -29,7 +29,7 @@ Litslena bygdegård ligger med bil ca
 
 ## Kollektivtrafik
 
-Busshållplats finns cirka 10 minuters promenad från bygdegården. Till Uppsala finns det (för tillfället) bussar minst 1 gång i timmen fram till 03.
+Busshållplats finns cirka 10 minuters promenad från bygdegården. Till Uppsala och Enköping finns det (för tillfället) bussar minst 1 gång i timmen fram till 03. 
 
 ## Gemensam transport
 
