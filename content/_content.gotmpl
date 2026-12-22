@@ -7,8 +7,9 @@
     {{ errorf "invites.toml: slug %q is used by both %q and %q" .slug (index $seen .slug) .names }}
   {{ else }}
     {{ $seen = merge $seen (dict .slug .names) }}
-    {{/* Several guests if the names contain " och ", "&" or a comma */}}
-    {{ $plural := findRE `(?i) och |&|,` .names | len | lt 0 }}
+    {{/* Several guests if the names contain " och ", " and ", "&", a comma
+         or "med sällskap" */}}
+    {{ $plural := findRE `(?i) och | and |&|,|med sällskap` .names | len | lt 0 }}
     {{/* Optional picture under the text: a file name in assets/invites/ */}}
     {{ $image := "" }}
     {{ with .image }}
